@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="/assets/img/favicon.ico">
+		<title>driver</title>
+		<script type="module" crossorigin="" src="/js/app.min.js?v=1773993220478"></script>
+		<link rel="stylesheet" crossorigin="" href="/css/app.min.css?v=1773993220478">
+	</head>
+	<body>
+		<div class="wrapper">
+			<!--
+data-fls-header-scroll-show="3000"
+data-fls-header
+data-fls-header-scroll="300"
+-->
+			<header data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="3000" class="header">
+				<div class="header__container">
+					<a class="header__logo" href="/">
+						<picture>
+							<source media="(max-width: 600px)" srcset="/assets/img/logo/logoGP-600.webp" type="image/webp">
+							<img class="img" alt="logo" src="/assets/img/logo/logoGP.webp">
+						</picture>
+					</a>
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="/" class="menu__link">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="/news" class="menu__link">news</a>
+								</li>
+								<li class="menu__item">
+									<a href="/videos" class="menu__link">videos</a>
+								</li>
+								<li class="menu__item">
+									<a href="/post" class="menu__link">post</a>
+								</li>
+								<li class="menu__item">
+									<a href="/pvideos" class="menu__link">post-video</a>
+								</li>
+								<li class="menu__item">
+									<a href="/standings" class="menu__link">standings</a>
+								</li>
+								<li class="menu__item">
+									<a href="/schedule" class="menu__link">schedule</a>
+								</li>
+								<li class="menu__item">
+									<a href="/results" class="menu__link">results</a>
+								</li>
+								<li class="menu__item">
+									<a href="/review" class="menu__link">review</a>
+								</li>
+								<li class="menu__item">
+									<a href="/teams" class="menu__link">teams</a>
+								</li>
+								<li class="menu__item">
+									<a href="/team" class="menu__link">team</a>
+								</li>
+								<li class="menu__item">
+									<a href="/driver" class="menu__link menu__link--active">driver</a>
+								</li>
+								<li class="menu__item">
+									<a href="/privacy" class="menu__link">privacy policy</a>
+								</li>
+								<li class="menu__item">
+									<a href="/contacts" class="menu__link">contacts</a>
+								</li>
+							</ul>
+						</nav>
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span class="icon-menu__icon">
+								<span></span>
+							</span>
+							<span class="icon-menu__text" data-menu="Menu" data-close="Close"></span>
+						</button>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--driver">
+				<section class="driver-banner">
+					<div class="driver-banner__container">
+						<div class="driver-banner__body">
+							<div class="driver-banner__image">
+								<picture>
+									<img alt="driver" src="/assets/img/driver/max-verstappen-red-bull-racing-kit-launch.avif">
+								</picture>
+							</div>
+							<div class="driver-banner__info">
+								<p class="driver-banner__name">Max</p>
+								<p class="driver-banner__surname">Verstappen</p>
+								<div class="news-banner__info">
+									<div class="news-banner__flag">
+										<picture>
+											<img class="img" src="/assets/img/icons/ES@2x.webp">
+										</picture>
+									</div>
+									<span class="news-banner__text">Netherlands · Formula 1</span>
+								</div>
+							</div>
+						</div>
+						<nav data-fls-breadcrumbs="" class="breadcrumbs">
+							<ul class="breadcrumbs-body">
+								<li class="breadcrumbs-item">
+									<a href="/" class="breadcrumbs-link">Home</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/teams" class="breadcrumbs-link">teams</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/team" class="breadcrumbs-link">Red Bull Racing</a>
+								</li>
+								<li class="breadcrumbs-item">
+									<a href="/team" class="breadcrumbs-link">Max
+
+              Verstappen</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</section>
+				<section class="driver-bio">
+					<div class="driver-bio__container">
+						<div class="driver-bio__body">
+							<div class="driver-bio__aside">
+								<div class="driver-bio__items">
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">30.09.1997</p>
+										<p class="item-bio__value">Born</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">2013</p>
+										<p class="item-bio__value">Career Start</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">Netherlands</p>
+										<p class="item-bio__value">Nationality</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">Red Bull Racing</p>
+										<p class="item-bio__value">Team</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">115</p>
+										<p class="item-bio__value">Podiums</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">3122.5</p>
+										<p class="item-bio__value">Points</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">215</p>
+										<p class="item-bio__value">Grands Prix entered</p>
+									</div>
+									<div class="driver-bio__item item-bio">
+										<p class="item-bio__type">1 (x64)</p>
+										<p class="item-bio__value">Highest race finish</p>
+									</div>
+								</div>
+							</div>
+							<div class="driver-bio__main">
+								<h5 class="driver-bio__title">
+									Now firmly established as one of the sport’s greats, four-time Formula One World
+            Champion Max Verstappen has been rewriting the record books since he became F1’s youngest driver when, aged
+            17, he made his debut with Scuderia Toro Rosso at the 2015 Australian Grand Prix.
+								</h5>
+								<div class="driver-bio__content">
+									<p class="driver-bio__txt">
+										A year later Max won on his Red Bull Racing debut, claiming victory at the 2016
+              Spanish Grand Prix to become the sport’s youngest winner.
+									</p>
+									<p class="driver-bio__txt">
+										Matching the Team’s improving fortunes, Max racked up a solid 10 victories and 42
+              podiums across his first four seasons with the Team, but in 2021 the Dutchman at last had a car with which
+              he could mount a title charge and, with 10 wins, 10 poles and 18 podiums he secured his first world title
+              at the end of a hard fought 2021 season.
+									</p>
+									<p class="driver-bio__txt">
+										While his first title was impressive, what followed was truly exceptional, as Max
+              stormed to a record-breaking 15 wins on his way to all-conquering second successive crown. The following
+              year, in the remarkable RB19, the Dutchman doubled down on the dominance, winning all but three of the 22
+              races to claim a third title and set a host of new benchmarks, including breaking his own record for most
+              wins in a season, establishing a new marker for consecutive wins – with 10 in a row between Miami and
+              Monza – and racking up the largest single-season points haul for a driver with 575.
+									</p>
+									<p class="driver-bio__txt">
+										2024 told a different tale, however, and after the Team’s dominance the field
+              became more competitive. After taking seven wins from the opening 10 races, the field increased in car
+              performance which saw Max not win for the next 10 races. Battling back, a drive for the ages from 17th on
+              the grid in Brazil to the top of the podium in wet conditions restored the momentum and three weeks later
+              Max sealed his fourth straight Championship win in Las Vegas. The achievement puts him in an exclusive
+              club of just six drivers to have won four titles or more, alongside legends such as Michael Schumacher,
+              Lewis Hamilton, Juan Manuel Fangio, Sebastian Vettel and Alain Prost.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="driver-achievements">
+					<div class="driver-achievements__container">
+						<div data-fls-title="" class="title__wrapper title__wrapper--white">
+							<div class="title__content">
+								<h3 class="title">Max Verstappen achievements</h3>
+							</div>
+							<div class="title__btns">
+								<button type="button" class="swiper-button-prev driver-achievements-prev"></button>
+								<button type="button" class="swiper-button-next driver-achievements-next"></button>
+							</div>
+						</div>
+						<div data-fls-slider="" class="driver-achievements__slider swiper">
+							<div class="driver-achievements__wrapper swiper-wrapper">
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/mv-race-wins-600.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/mv-race-wins.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Drivers` World Championship</span>
+										</div>
+										<div class="item-achievements__num">4</div>
+									</a>
+								</div>
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/max-wins-fourth-world-title-600.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/max-wins-fourth-world-title.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Wins</span>
+										</div>
+										<div class="item-achievements__num">63</div>
+									</a>
+								</div>
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021-600.webp" type="image/webp">
+												<source media="(max-width: 1200px)" srcset="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021-1200.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Podiums</span>
+										</div>
+										<div class="item-achievements__num">112</div>
+									</a>
+								</div>
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/mv-podium-600.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/mv-podium.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Fastest Laps</span>
+										</div>
+										<div class="item-achievements__num">33</div>
+									</a>
+								</div>
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/mv-fastest-lap-600.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/mv-fastest-lap.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Wins</span>
+										</div>
+										<div class="item-achievements__num">40</div>
+									</a>
+								</div>
+								<div class="driver-achievements__slide swiper-slide">
+									<a href="/post" class="driver-achievements__item item-achievements">
+										<div class="item-achievements__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021-600.webp" type="image/webp">
+												<source media="(max-width: 1200px)" srcset="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021-1200.webp" type="image/webp">
+												<img alt="achievements" src="/assets/img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021.webp">
+											</picture>
+										</div>
+										<div class="item-achievements__type">
+											<span>Wins</span>
+										</div>
+										<div class="item-achievements__num">12</div>
+									</a>
+								</div>
+							</div>
+							<div class="swiper-pagination"></div>
+						</div>
+						<!--
+<div class="driver-achievements__items">
+<a href="/post" class="driver-achievements__item item-achievements">
+<div class="item-achievements__image"><img src="@img/achievements/mv-race-wins.png" alt="achievements"></div>
+<div class="item-achievements__type"><span>Drivers` World Championship</span></div>
+<div class="item-achievements__num">4</div>
+</a>
+<a href="/post" class="driver-achievements__item item-achievements">
+<div class="item-achievements__image"><img src="@img/achievements/max-wins-fourth-world-title.jpg"
+alt="achievements"></div>
+<div class="item-achievements__type"><span>Wins</span></div>
+<div class="item-achievements__num">4</div>
+</a>
+<a href="/post" class="driver-achievements__item item-achievements">
+<div class="item-achievements__image"><img
+src="@img/achievements/max-verstappen-emilia-eomagna-grand-prix-2021.jpg" alt="achievements"></div>
+<div class="item-achievements__type"><span>Wins</span></div>
+<div class="item-achievements__num">4</div>
+</a>
+<a href="/post" class="driver-achievements__item item-achievements">
+<div class="item-achievements__image"><img src="@img/achievements/mv-podium.png" alt="achievements"></div>
+<div class="item-achievements__type"><span>Wins</span></div>
+<div class="item-achievements__num">4</div>
+</a>
+</div>
+-->
+					</div>
+				</section>
+				<section class="team-technic">
+					<div class="team-technic__container">
+						<div data-fls-title="" class="title__wrapper title__wrapper--white">
+							<div class="title__content">
+								<h3 class="title">My Dream Team</h3>
+							</div>
+							<div class="title__btns">
+								<button type="button" class="swiper-button-prev team-technic-prev"></button>
+								<button type="button" class="swiper-button-next team-technic-next"></button>
+							</div>
+						</div>
+						<div data-fls-slider="" class="team-technic__slider swiper">
+							<div class="team-technic__wrapper swiper-wrapper">
+								<div class="team-technic__slide swiper-slide">
+									<a href="/team" class="team-technic__item item-technic">
+										<div class="item-technic__image">
+											<picture>
+												<img alt="team" src="/assets/img/technic/1.avif">
+											</picture>
+										</div>
+										<div class="item-technic__content">
+											<p class="item-technic__name">Richard Wolverson</p>
+										</div>
+									</a>
+								</div>
+								<div class="team-technic__slide swiper-slide">
+									<a href="/team" class="team-technic__item item-technic">
+										<div class="item-technic__image">
+											<picture>
+												<img alt="team" src="/assets/img/technic/2.avif">
+											</picture>
+										</div>
+										<div class="item-technic__content">
+											<p class="item-technic__name">Richard Wolverson</p>
+										</div>
+									</a>
+								</div>
+								<div class="team-technic__slide swiper-slide">
+									<a href="/team" class="team-technic__item item-technic">
+										<div class="item-technic__image">
+											<picture>
+												<img alt="team" src="/assets/img/technic/3.avif">
+											</picture>
+										</div>
+										<div class="item-technic__content">
+											<p class="item-technic__name">Richard Wolverson</p>
+										</div>
+									</a>
+								</div>
+								<div class="team-technic__slide swiper-slide">
+									<a href="/team" class="team-technic__item item-technic">
+										<div class="item-technic__image">
+											<picture>
+												<img alt="team" src="/assets/img/technic/4.avif">
+											</picture>
+										</div>
+										<div class="item-technic__content">
+											<p class="item-technic__name">Richard Wolverson</p>
+										</div>
+									</a>
+								</div>
+								<div class="team-technic__slide swiper-slide">
+									<a href="/team" class="team-technic__item item-technic">
+										<div class="item-technic__image">
+											<picture>
+												<img alt="team" src="/assets/img/technic/5.avif">
+											</picture>
+										</div>
+										<div class="item-technic__content">
+											<p class="item-technic__name">Richard Wolverson</p>
+										</div>
+									</a>
+								</div>
+							</div>
+							<div class="swiper-pagination"></div>
+						</div>
+					</div>
+				</section>
+				<section class="car">
+					<div class="car__container">
+						<div class="car__body">
+							<div data-fls-title="" class="title__wrapper title__wrapper--white">
+								<div class="title__content">
+									<h3 class="title">All Cars</h3>
+								</div>
+								<div class="title__btns">
+									<button type="button" class="swiper-button-prev car-prev"></button>
+									<button type="button" class="swiper-button-next car-next"></button>
+								</div>
+							</div>
+							<div data-fls-slider="" class="car__slider swiper">
+								<div class="car__wrapper swiper-wrapper">
+									<div class="car__slide swiper-slide">
+										<div class="car__item item-car">
+											<div class="item-car__main">
+												<div class="item-car__model">
+													RB
+													<span>20</span>
+													<div class="item-car__bolid">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/car/rb20-600.webp" type="image/webp">
+															<img alt="car" src="/assets/img/car/rb20.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+											<div class="item-car__info">
+												<div class="item-car__logos">
+													<div class="item-car__logo">
+														<img src="/assets/img/logo/logo_championship_drivers_2024.3a25332e.svg" alt="logo">
+													</div>
+													<div class="item-car__logo">
+														<img src="/assets/img/logo/logo_championship_2023.839767cb.svg" alt="logo">
+													</div>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Drivers</h5>
+													<a href="/driver" class="item-car__driver-name">Max Verstappenz</a>
+													<a href="/driver" class="item-car__driver-name">Sergio Perez</a>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Designer</h5>
+													<a href="/news" class="item-car__driver-name">Adrian Newey</a>
+												</div>
+												<div class="item-car__achievements">
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Wins</p>
+														<p class="item-car__achievement-value">16</p>
+													</div>
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Podiums</p>
+														<p class="item-car__achievement-value">18</p>
+													</div>
+												</div>
+												<div class="item-car__btns">
+													<a data-fls-btn="" class="btn" href="/post">
+														<span class="btn-txt">More Details</span>
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="car__slide swiper-slide">
+										<div class="car__item item-car">
+											<div class="item-car__main">
+												<div class="item-car__model">
+													RB
+													<span>19</span>
+													<div class="item-car__bolid">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/car/rb19-600.webp" type="image/webp">
+															<img alt="car" src="/assets/img/car/rb19.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+											<div class="item-car__info">
+												<div class="item-car__logos">
+													<div class="item-car__logo">
+														<img src="/assets/img/logo/logo_championship_drivers_2024.3a25332e.svg" alt="logo">
+													</div>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Drivers</h5>
+													<a href="/driver" class="item-car__driver-name">Max Verstappenz</a>
+													<a href="/driver" class="item-car__driver-name">Sergio Perez</a>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Designer</h5>
+													<a href="/news" class="item-car__driver-name">Adrian Newey</a>
+												</div>
+												<div class="item-car__achievements">
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Wins</p>
+														<p class="item-car__achievement-value">16</p>
+													</div>
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Podiums</p>
+														<p class="item-car__achievement-value">18</p>
+													</div>
+												</div>
+												<div class="item-car__btns">
+													<a data-fls-btn="" class="btn" href="/post">
+														<span class="btn-txt">More Details</span>
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="car__slide swiper-slide">
+										<div class="car__item item-car">
+											<div class="item-car__main">
+												<div class="item-car__model">
+													RB
+													<span>18</span>
+													<div class="item-car__bolid">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/car/rb18-600.webp" type="image/webp">
+															<img alt="car" src="/assets/img/car/rb18.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+											<div class="item-car__info">
+												<div class="item-car__logos">
+													<div class="item-car__logo">
+														<img src="/assets/img/logo/logo_championship_drivers_2024.3a25332e.svg" alt="logo">
+													</div>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Drivers</h5>
+													<a href="/driver" class="item-car__driver-name">Max Verstappenz</a>
+													<a href="/driver" class="item-car__driver-name">Sergio Perez</a>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Designer</h5>
+													<a href="/news" class="item-car__driver-name">Adrian Newey</a>
+												</div>
+												<div class="item-car__achievements">
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Wins</p>
+														<p class="item-car__achievement-value">16</p>
+													</div>
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Podiums</p>
+														<p class="item-car__achievement-value">18</p>
+													</div>
+												</div>
+												<div class="item-car__btns">
+													<a data-fls-btn="" class="btn" href="/post">
+														<span class="btn-txt">More Details</span>
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									<div class="car__slide swiper-slide">
+										<div class="car__item item-car">
+											<div class="item-car__main">
+												<div class="item-car__model">
+													RB
+													<span>16</span>
+													<div class="item-car__bolid">
+														<picture>
+															<source media="(max-width: 600px)" srcset="/assets/img/car/rb16b-600.webp" type="image/webp">
+															<img alt="car" src="/assets/img/car/rb16b.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+											<div class="item-car__info">
+												<div class="item-car__logos">
+													<div class="item-car__logo">
+														<img src="/assets/img/logo/logo_championship_drivers_2024.3a25332e.svg" alt="logo">
+													</div>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Drivers</h5>
+													<a href="/driver" class="item-car__driver-name">Max Verstappenz</a>
+													<a href="/driver" class="item-car__driver-name">Sergio Perez</a>
+												</div>
+												<div class="item-car__drivers">
+													<h5 class="item-car__driver-title">Designer</h5>
+													<a href="/news" class="item-car__driver-name">Adrian Newey</a>
+												</div>
+												<div class="item-car__achievements">
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Wins</p>
+														<p class="item-car__achievement-value">16</p>
+													</div>
+													<div class="item-car__achievement">
+														<p class="item-car__achievement-type">Podiums</p>
+														<p class="item-car__achievement-value">18</p>
+													</div>
+												</div>
+												<div class="item-car__btns">
+													<a data-fls-btn="" class="btn" href="/post">
+														<span class="btn-txt">More Details</span>
+													</a>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="swiper-pagination"></div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="home-news">
+					<div class="home-news__container">
+						<div data-fls-title="" class="title__wrapper title__wrapper--white">
+							<div class="title__content">
+								<h3 class="title">Latest News</h3>
+							</div>
+							<div class="title__btns">
+								<button type="button" class="swiper-button-prev home-news-prev"></button>
+								<button type="button" class="swiper-button-next home-news-next"></button>
+							</div>
+						</div>
+						<div data-fls-slider="" class="home-news__slider swiper">
+							<div class="home-news__wrapper swiper-wrapper">
+								<div class="home-news__slide swiper-slide">
+									<a href="/post" class="home-news__item item-news">
+										<div class="item-news__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/10-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/10-1200.avif" type="image/avif">
+												<img alt="news" src="/assets/img/hero/10.avif">
+											</picture>
+										</div>
+										<div class="item-news__content">
+											<h5 class="item-news__title">Revealed: The new Oracle Red Bull Racing RB21</h5>
+											<p class="item-news__descr">
+												Red Bull Racing’s RB21 was unveiled at F1’s first global launch -
+                  with a bold
+											</p>
+											<p class="item-news__time">
+												<span>5</span>
+												min read
+											</p>
+										</div>
+									</a>
+								</div>
+								<div class="home-news__slide swiper-slide">
+									<a href="/post" class="home-news__item item-news">
+										<div class="item-news__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/11-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/11-1200.avif" type="image/avif">
+												<img alt="news" src="/assets/img/hero/11.avif">
+											</picture>
+										</div>
+										<div class="item-news__content">
+											<h5 class="item-news__title">Revealed: The new Oracle Red Bull Racing RB21</h5>
+											<p class="item-news__descr">
+												Red Bull Racing’s RB21 was unveiled at F1’s first global launch -
+                  with a bold
+											</p>
+											<p class="item-news__time">
+												<span>5</span>
+												min read
+											</p>
+										</div>
+									</a>
+								</div>
+								<div class="home-news__slide swiper-slide">
+									<a href="/post" class="home-news__item item-news">
+										<div class="item-news__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/12-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/12-1200.avif" type="image/avif">
+												<img alt="news" src="/assets/img/hero/12.avif">
+											</picture>
+										</div>
+										<div class="item-news__content">
+											<h5 class="item-news__title">Revealed: The new Oracle Red Bull Racing RB21</h5>
+											<p class="item-news__descr">
+												Red Bull Racing’s RB21 was unveiled at F1’s first global launch -
+                  with a bold
+											</p>
+											<p class="item-news__time">
+												<span>5</span>
+												min read
+											</p>
+										</div>
+									</a>
+								</div>
+								<div class="home-news__slide swiper-slide">
+									<a href="/post" class="home-news__item item-news">
+										<div class="item-news__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/13-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/13-1200.avif" type="image/avif">
+												<img alt="news" src="/assets/img/hero/13.avif">
+											</picture>
+										</div>
+										<div class="item-news__content">
+											<h5 class="item-news__title">Revealed: The new Oracle Red Bull Racing RB21</h5>
+											<p class="item-news__descr">
+												Red Bull Racing’s RB21 was unveiled at F1’s first global launch -
+                  with a bold
+											</p>
+											<p class="item-news__time">
+												<span>5</span>
+												min read
+											</p>
+										</div>
+									</a>
+								</div>
+								<div class="home-news__slide swiper-slide">
+									<a href="/post" class="home-news__item item-news">
+										<div class="item-news__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/14-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/14-1200.avif" type="image/avif">
+												<img alt="news" src="/assets/img/hero/14.avif">
+											</picture>
+										</div>
+										<div class="item-news__content">
+											<h5 class="item-news__title">Revealed: The new Oracle Red Bull Racing RB21</h5>
+											<p class="item-news__descr">
+												Red Bull Racing’s RB21 was unveiled at F1’s first global launch -
+                  with a bold
+											</p>
+											<p class="item-news__time">
+												<span>5</span>
+												min read
+											</p>
+										</div>
+									</a>
+								</div>
+							</div>
+							<div class="swiper-pagination"></div>
+						</div>
+					</div>
+				</section>
+				<section class="home-video">
+					<div class="home-video__container">
+						<div data-fls-title="" class="title__wrapper title__wrapper--white">
+							<div class="title__content">
+								<h3 class="title">Best moments</h3>
+							</div>
+							<div class="title__btns">
+								<button type="button" class="swiper-button-prev home-video-prev"></button>
+								<button type="button" class="swiper-button-next home-video-next"></button>
+							</div>
+						</div>
+						<div data-fls-slider="" class="home-video__slider swiper">
+							<div class="home-video__wrapper swiper-wrapper">
+								<div class="home-video__slide swiper-slide">
+									<div class="home-video__item item-video">
+										<div class="item-video__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/2025-season-review-talking-bull-600.avif" type="image/avif">
+												<img alt="video" src="/assets/img/hero/2025-season-review-talking-bull.avif">
+											</picture>
+											<a data-fls-play="" href="#" class="play --icon-play"></a>
+										</div>
+										<div class="item-video__content">
+											<h5 class="item-video__title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h5>
+										</div>
+									</div>
+								</div>
+								<div class="home-video__slide swiper-slide">
+									<div class="home-video__item item-video">
+										<div class="item-video__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/3-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/3-1200.avif" type="image/avif">
+												<img alt="video" src="/assets/img/hero/3.avif">
+											</picture>
+											<a data-fls-play="" href="#" class="play --icon-play"></a>
+										</div>
+										<div class="item-video__content">
+											<h5 class="item-video__title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h5>
+										</div>
+									</div>
+								</div>
+								<div class="home-video__slide swiper-slide">
+									<div class="home-video__item item-video">
+										<div class="item-video__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/best-of-max-verstappen-2025-600.avif" type="image/avif">
+												<img alt="video" src="/assets/img/hero/best-of-max-verstappen-2025.avif">
+											</picture>
+											<a data-fls-play="" href="#" class="play --icon-play"></a>
+										</div>
+										<div class="item-video__content">
+											<h5 class="item-video__title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h5>
+										</div>
+									</div>
+								</div>
+								<div class="home-video__slide swiper-slide">
+									<div class="home-video__item item-video">
+										<div class="item-video__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/10-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/10-1200.avif" type="image/avif">
+												<img alt="video" src="/assets/img/hero/10.avif">
+											</picture>
+											<a data-fls-play="" href="#" class="play --icon-play"></a>
+										</div>
+										<div class="item-video__content">
+											<h5 class="item-video__title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h5>
+										</div>
+									</div>
+								</div>
+								<div class="home-video__slide swiper-slide">
+									<div class="home-video__item item-video">
+										<div class="item-video__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="/assets/img/hero/12-600.avif" type="image/avif">
+												<source media="(max-width: 1200px)" srcset="/assets/img/hero/12-1200.avif" type="image/avif">
+												<img alt="video" src="/assets/img/hero/12.avif">
+											</picture>
+											<a data-fls-play="" href="#" class="play --icon-play"></a>
+										</div>
+										<div class="item-video__content">
+											<h5 class="item-video__title">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h5>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-pagination"></div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer-search">
+					<div class="footer__divi"></div>
+					<div class="footer-search__body">
+						<span class="footer-search__txt fc_white">Looking for something
+				specific?</span>
+						<a data-fls-btn="" class="btn" href="/post">
+							<span class="btn-txt">Search</span>
+						</a>
+					</div>
+					<div class="footer__divi"></div>
+				</div>
+				<div class="footer__container">
+					<div class="footer__body">
+						<div class="footer__nav flex_grow">
+							<div class="footer__menu">
+								<ul class="footer__menu-list">
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Products</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Contact Us</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Jobs</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Media</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Red Bull Shop</a>
+									</li>
+								</ul>
+							</div>
+							<div class="footer__menu">
+								<ul class="footer__menu-list reset">
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Cookie Settings</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Privacy Policy</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Terms of Use</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Imprint</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Brand Protection</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Fraud Warning</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Gender Pay Report</a>
+									</li>
+									<li class="footer__menu-item">
+										<a class="footer__menu-link" href="#">Modern Slavery
+								Statement</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="footer__copyright">
+							© 2025 Copyright. Red Bull Technology Limited.
+							<br>
+							All Rights Reserved.
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
